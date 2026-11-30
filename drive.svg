@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Mon Drive">
+  <defs>
+    <linearGradient id="bleu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4d8df5"/>
+      <stop offset="1" stop-color="#2653c9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#101116"/>
+  <g transform="translate(400 170) scale(2)">
+    <rect x="0" y="0" width="200" height="200" rx="56" fill="url(#bleu)"/>
+    <g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="38" y="52" width="124" height="96" rx="14"/>
+      <path d="M38 104h124"/>
+    </g>
+    <circle cx="66" cy="126" r="7" fill="#ffffff"/>
+    <circle cx="94" cy="126" r="7" fill="#ffffff"/>
+  </g>
+  <text x="600" y="720" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="140" font-weight="700" letter-spacing="-3" fill="#ffffff">Mon Drive</text>
+</svg>

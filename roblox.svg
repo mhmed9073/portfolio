@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Jeu de minage Roblox">
+  <defs>
+    <linearGradient id="vert" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#45d47f"/>
+      <stop offset="1" stop-color="#1d7a46"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#101116"/>
+  <g transform="translate(400 170) scale(2)">
+    <rect x="0" y="0" width="200" height="200" rx="56" fill="url(#vert)"/>
+    <g fill="none" stroke="#ffffff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M72 58h56l26 32-54 76-54-76z"/>
+      <path d="M72 58l16 30h24l16-30"/>
+      <path d="M44 90h112"/>
+      <path d="M88 88l12 78 12-78"/>
+    </g>
+    <g stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".9">
+      <path d="M158 34v18M149 43h18"/>
+      <path d="M34 146v14M27 153h14"/>
+    </g>
+  </g>
+  <text x="600" y="720" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="124" font-weight="700" letter-spacing="-3" fill="#ffffff">Jeu de minage</text>
+</svg>

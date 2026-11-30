@@ -18,6 +18,7 @@ header{position:fixed;inset:0 0 auto 0;z-index:5;display:flex;align-items:center
 .mark{width:34px;height:42px;border:1.5px solid var(--text);border-radius:5px;display:grid;place-items:center;font-weight:600;font-size:15px}
 .who b{display:block;font-size:14px;font-weight:500}
 .who span{font-size:11px;color:var(--muted)}
+.who-logo{width:40px;height:40px;border-radius:50%;object-fit:cover;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
 nav.pill{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:2px;padding:4px;border:1px solid var(--line);border-radius:999px;background:rgba(30,30,30,.7);backdrop-filter:blur(12px)}
 nav.pill button{font:inherit;font-size:12px;color:var(--muted);background:none;border:0;padding:8px 18px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
 nav.pill button[aria-current="page"]{background:#2e2e2e;color:var(--text)}
@@ -58,7 +59,7 @@ h1 em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;padding-rig
 .projects .row[data-cat="jeux"]::before{background:linear-gradient(135deg,#143a22,#3ec46d 170%)}
 .projects .row[data-cat="electronique"]::before{background:linear-gradient(135deg,#2a1a40,#9b5cf0 170%)}
 .projects .row .shot{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;background:#101116;margin-bottom:20px}
-.projects .row[data-p="chat"]::before{display:none}
+.projects .row[data-p="chat"]::before,.projects .row[data-p="drive"]::before,.projects .row[data-p="roblox"]::before{display:none}
 .projects .row h3{margin:0 22px 8px;font-size:20px;font-weight:600;letter-spacing:-.02em}
 .projects .row p{margin:0 22px 18px;font-size:14px}
 .projects .row .tags{margin:auto 22px 0;justify-content:flex-start}

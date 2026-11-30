@@ -25,6 +25,7 @@
   window.addEventListener("resize",spy);
   var lang="fr", tr=[], EN={
     "Développeur full stack":"Full stack developer","Développeur full stack.":"Full stack developer.",
+    "co-fondateur & co-ceo de MMTStudio":"co-founder & co-CEO of MMTStudio",
     "Projets":"Projects","Domaines":"Expertise","Mes domaines":"My expertise",
     "Je transforme mes idées en projets qui marchent, dans cinq domaines.":"I turn my ideas into projects that work, across five areas.",
     "Développement web":"Web development",
@@ -36,11 +37,10 @@
     "Électronique connectée":"Connected electronics",
     "Cartes Arduino, capteurs et automatisation, comme ma mini-serre qui arrose toute seule.":"Arduino boards, sensors and automation, like my mini greenhouse that waters itself.",
     "Applications Android":"Android apps",
-    "Applications mobiles pour mon usage perso, comme mon lecteur de musique.":"Mobile apps for my own use, like my music player.","Tous":"All","Systèmes":"Systems","Jeux":"Games","Électronique":"Electronics","CV ↗":"Resume ↗",
+    "Applications mobiles pour mon usage perso, comme mon lecteur de musique.":"Mobile apps for my own use, like my music player.","Tous":"All","Jeux":"Games","Électronique":"Electronics","CV ↗":"Resume ↗",
     "Je développe des logiciels, des jeux & des":"I develop software, games &","systèmes.":"systems.",
     "De la personnalisation de bureaux Linux à l’électronique connectée, en passant par le développement de jeux sur Roblox.":"From customizing Linux desktops to connected electronics, and developing games on Roblox.",
     "Langages et technologies que j’utilise.":"Languages and technologies I use.",
-    "Un bureau et un dock façon macOS pour Linux, avec une barre de menu et un dock traduits de MacOSDock.":"A macOS-style desktop and dock for Linux, with a menu bar and a dock ported from MacOSDock.",
     "Plateforme de chat":"Chat platform",
     "Une application de discussion en ligne avec communautés, salons et messages en temps réel.":"An online chat app with communities, channels and real-time messages.",
     "Temps réel":"Real time","Jeu de minage Roblox":"Roblox mining game",
@@ -49,6 +49,8 @@
     "Une appli Android inspirée d’Amerigo, capable de télécharger une playlist entière.":"An Android app inspired by Amerigo, able to download a whole playlist at once.",
     "Mini-serre connectée":"Connected mini greenhouse",
     "Une serre qui mesure la température, l’humidité de l’air et du sol, et arrose toute seule.":"A greenhouse that measures air temperature, air humidity and soil moisture, and waters itself.",
+    "Mon propre drive : un serveur de fichiers en Node.js avec connexion, upload, dossiers et lecture vidéo, accessible depuis le navigateur.":"My own drive: a Node.js file server with sign-in, uploads, folders and video playback, accessible from the browser.",
+    "Sans dépendance":"No dependencies",
     "Je suis développeur full stack et je transforme mes idées en projets qui marchent, du logiciel système aux jeux en passant par l’électronique.":"I’m a full stack developer, and I turn my ideas into projects that work, from system software to games to electronics.",
     "J’aime comprendre comment les choses fonctionnent en dessous, puis les rendre simples à utiliser.":"I like understanding how things work underneath, then making them simple to use.",
     "Langages":"Languages","Écris-moi sur l’une de ces plateformes.":"Message me on any of these platforms.",
@@ -66,8 +68,8 @@
   }
   lb.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){if(b.dataset.l!==lang)setLang(b.dataset.l)})});
   var PD={
-    astra:{fr:{t:"AstraOS",d:"Un environnement de bureau pour Linux, avec un bureau et un dock inspirés de macOS.",p:["Bureau avec fond d’écran et icônes (astra-shell)","Dock façon macOS (astra-dock), écrit en Rust avec GTK4 et gtk4-layer-shell","Dock traduit du projet MacOSDock, à l’origine en TypeScript pour GNOME","Cible : le compositeur Wayfire"],g:["Rust","GTK4","Wayfire"]},
-      en:{t:"AstraOS",d:"A desktop environment for Linux, with a macOS-inspired desktop and dock.",p:["Desktop with wallpaper and icons (astra-shell)","macOS-style dock (astra-dock), written in Rust with GTK4 and gtk4-layer-shell","Dock ported from the MacOSDock project, originally TypeScript for GNOME","Target: the Wayfire compositor"],g:["Rust","GTK4","Wayfire"]}},
+    drive:{fr:{t:"Mon Drive",d:"Un drive personnel qui tourne sur mon ordinateur : je me connecte depuis un navigateur et je gère mes fichiers.",p:["Serveur HTTP écrit en Node.js, sans aucune dépendance","Connexion par mot de passe et sessions par cookie","Envoi de fichiers volumineux en streaming, avec reprise et lecture vidéo (requêtes Range)","Dossiers, renommage, déplacement et suppression","Interface responsive en HTML, CSS et JavaScript, avec thèmes clair et sombre","Protection contre les chemins qui sortent du dossier partagé"],g:["Node.js","JavaScript","HTTP"]},
+      en:{t:"My Drive",d:"A personal drive running on my own computer: I sign in from a browser and manage my files.",p:["HTTP server written in Node.js with no dependencies","Password sign-in with cookie sessions","Large file uploads via streaming, with resume and video playback (Range requests)","Folders, renaming, moving and deleting","Responsive HTML, CSS and JavaScript interface, with light and dark themes","Protection against paths escaping the shared folder"],g:["Node.js","JavaScript","HTTP"]}},
     chat:{fr:{t:"Plateforme de chat",d:"Une application de discussion en ligne, pensée autour de trois idées.",p:["Des communautés qui regroupent des salons","Des salons de discussion","Des messages en temps réel"],g:["Web","Temps réel"]},
       en:{t:"Chat platform",d:"An online chat app built around three ideas.",p:["Communities that group channels","Discussion channels","Real-time messages"],g:["Web","Real time"]}},
     roblox:{fr:{t:"Jeu de minage Roblox",d:"Un jeu de minage avec détecteur de métaux, de la Terre jusqu’à l’espace. Projet en cours.",p:["On trouve les minerais avec un détecteur de métaux, puis on les mine à la pioche","Progression de la Terre vers l’espace : une fois la fusée achetée, on apparaît directement dans l’espace","Les joueurs gratuits ne sont jamais bloqués : le payant sert à gagner du temps","Stand de vente sur Terre et sac dont la capacité s’améliore","Pioche et détecteur dont les caractéristiques changent selon le niveau","Zones sur Terre : Forêt en cours, puis Désert et Montagne","Modèles 3D générés avec Meshy pour la pioche, le détecteur et la fusée"],g:["Roblox Studio","Luau"]},
