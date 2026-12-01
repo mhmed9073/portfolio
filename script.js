@@ -61,7 +61,7 @@
     lang=l;
     tr.forEach(function(o){o.n.nodeValue=lang==="en"?o.fr.replace(o.k,EN[o.k]):o.fr});
     document.documentElement.lang=lang;
-    document.title=lang==="en"?"mhmed9073 — Full stack developer":"mhmed9073 — Développeur full stack";
+    document.title="mhmed9073";
     lb.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===lang?"true":"false")});
   }
   lb.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){if(b.dataset.l!==lang)setLang(b.dataset.l)})});
