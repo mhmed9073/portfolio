@@ -31,7 +31,7 @@
     "Développement web":"Web development",
     "Développeur full stack : sites et applications web, comme ce portfolio et ma plateforme de chat.":"Full stack developer: websites and web apps, like this portfolio and my chat platform.",
     "Jeux Roblox":"Roblox games",
-    "Création et scripting de jeux en Luau, comme mon jeu de minage avec détecteur de métaux.":"Building and scripting games in Luau, like my mining game with a metal detector.",
+    "Création et scripting de jeux en Luau, comme Mining Simulator.":"Building and scripting games in Luau, like Mining Simulator.",
     "Électronique connectée":"Connected electronics",
     "Cartes Arduino, capteurs et automatisation, comme ma mini-serre qui arrose toute seule.":"Arduino boards, sensors and automation, like my mini greenhouse that waters itself.",
     "Applications Android":"Android apps",
@@ -41,8 +41,8 @@
     "Langages et technologies que j’utilise.":"Languages and technologies I use.",
     "Plateforme de chat":"Chat platform",
     "Une application de discussion en ligne avec communautés, salons et messages en temps réel.":"An online chat app with communities, channels and real-time messages.",
-    "Temps réel":"Real time","Jeu de minage Roblox":"Roblox mining game",
-    "Un détecteur de métaux pour miner sur Terre puis dans l’espace, avec zones, boutique, sac et Game Pass.":"A metal detector for mining on Earth, then in space, with zones, a shop, a bag and a Game Pass.",
+    "Temps réel":"Real time","Jouer sur Roblox ↗":"Play on Roblox ↗",
+    "Un simulateur de minage en ligne : on mine des rochers, on vend ses minerais et on débloque toutes les zones du canyon.":"An online mining simulator: mine rocks, sell your ores and unlock every canyon zone.",
     "Lecteur de musique":"Music player",
     "Une appli Android inspirée d’Amerigo, capable de télécharger une playlist entière.":"An Android app inspired by Amerigo, able to download a whole playlist at once.",
     "Mini-serre connectée":"Connected mini greenhouse",
@@ -63,6 +63,7 @@
     document.documentElement.lang=lang;
     document.title="mhmed9073";
     lb.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===lang?"true":"false")});
+    if(curP&&mo.classList.contains("open"))fill(PD[curP][lang]);
   }
   lb.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){if(b.dataset.l!==lang)setLang(b.dataset.l)})});
   var PD={
@@ -70,28 +71,37 @@
       en:{t:"My Drive",d:"A personal drive running on my own computer: I sign in from a browser and manage my files.",p:["HTTP server written in Node.js with no dependencies","Password sign-in with cookie sessions","Large file uploads via streaming, with resume and video playback (Range requests)","Folders, renaming, moving and deleting","Responsive HTML, CSS and JavaScript interface, with light and dark themes","Protection against paths escaping the shared folder"],g:["Node.js","JavaScript","HTTP"]}},
     chat:{fr:{t:"Plateforme de chat",d:"Une application de discussion en ligne, pensée autour de trois idées.",p:["Des communautés qui regroupent des salons","Des salons de discussion","Des messages en temps réel"],g:["Web","Temps réel"]},
       en:{t:"Chat platform",d:"An online chat app built around three ideas.",p:["Communities that group channels","Discussion channels","Real-time messages"],g:["Web","Real time"]}},
-    roblox:{fr:{t:"Jeu de minage Roblox",d:"Un jeu de minage avec détecteur de métaux, de la Terre jusqu’à l’espace. Projet en cours.",p:["On trouve les minerais avec un détecteur de métaux, puis on les mine à la pioche","Progression de la Terre vers l’espace : une fois la fusée achetée, on apparaît directement dans l’espace","Les joueurs gratuits ne sont jamais bloqués : le payant sert à gagner du temps","Stand de vente sur Terre et sac dont la capacité s’améliore","Pioche et détecteur dont les caractéristiques changent selon le niveau","Zones sur Terre : Forêt en cours, puis Désert et Montagne","Modèles 3D générés avec Meshy pour la pioche, le détecteur et la fusée"],g:["Roblox Studio","Luau"]},
-      en:{t:"Roblox mining game",d:"A mining game with a metal detector, from Earth all the way to space. Work in progress.",p:["Find ores with a metal detector, then mine them with a pickaxe","Progress from Earth to space: once the rocket is bought, you spawn straight in space","Free players are never blocked: paying only saves time","A sell stand on Earth and a bag with upgradable capacity","Pickaxe and detector stats change with their level","Zones on Earth: Forest in progress, then Desert and Mountain","3D models generated with Meshy for the pickaxe, the detector and the rocket"],g:["Roblox Studio","Luau"]}},
+    roblox:{fr:{t:"Mining Simulator",d:"Un simulateur de minage sur Roblox : mine, vends tes minerais et débloque toutes les zones du canyon.",u:"https://www.roblox.com/fr/games/130172806233810/Mining-Simulator",img:"mining-simulator-banner.webp",p:["On mine les rochers à la pioche, puis on vend les minerais","Progression par zones : le canyon se débloque au fil des gains","Pioche et sac s’améliorent aux stands, pour miner plus et porter plus","Des œufs donnent des pets qui augmentent les gains","Un minerai géant apparaît toutes les 5 minutes : à attraper avant les autres"],g:["Roblox Studio","Luau"]},
+      en:{t:"Mining Simulator",d:"A Roblox mining simulator: mine, sell your ores and unlock every canyon zone.",u:"https://www.roblox.com/fr/games/130172806233810/Mining-Simulator",img:"mining-simulator-banner.webp",p:["Mine rocks with the pickaxe, then sell the ores","Zone-based progress: the canyon unlocks as you earn","Pickaxe and bag improve at the stands, to mine more and carry more","Eggs give pets that boost your earnings","A giant ore appears every 5 minutes: grab it before the others"],g:["Roblox Studio","Luau"]}},
     music:{fr:{t:"Lecteur de musique",d:"Une appli Android de lecteur de musique pour mon usage perso, inspirée d’Amerigo.",p:["Télécharger une playlist entière d’un coup","Cible : Android (d’abord pensée pour iPhone)","Usage personnel uniquement"],g:["Android","Mobile"]},
       en:{t:"Music player",d:"An Android music player app for my own use, inspired by Amerigo.",p:["Download a whole playlist at once","Target: Android (first designed for iPhone)","Personal use only"],g:["Android","Mobile"]}},
     serre:{fr:{t:"Mini-serre connectée",d:"Un système autonome qui surveille la serre et arrose quand il le faut.",p:["Mesure de la température et de l’humidité de l’air (DHT11)","Affichage sur un écran LCD I2C 1602","Arrosage par mini pompe quand le sol est trop sec (capteur d’humidité capacitif)","Carte Arduino Uno R4, simulation préalable sous Proteus","Prévu ensuite : mesure de la luminosité et trappe pivotante"],g:["Arduino Uno R4","Proteus"]},
       en:{t:"Connected mini greenhouse",d:"A standalone system that monitors the greenhouse and waters it when needed.",p:["Measures air temperature and humidity (DHT11)","Shows readings on an I2C 1602 LCD","Waters with a mini pump when the soil is too dry (capacitive moisture sensor)","Arduino Uno R4 board, simulated beforehand in Proteus","Planned next: light measurement and a pivoting hatch"],g:["Arduino Uno R4","Proteus"]}}
   };
-  var mo=document.getElementById("modal"), lastF=null;
-  function openP(id){
-    var d=PD[id][lang];
+  var mo=document.getElementById("modal"), lastF=null, curP=null;
+  function fill(d){
     document.getElementById("mt").textContent=d.t;
     document.getElementById("md").textContent=d.d;
     var ul=document.getElementById("ml");ul.textContent="";
     d.p.forEach(function(x){var li=document.createElement("li");li.textContent=x;ul.appendChild(li)});
     var tg=document.getElementById("mtags");tg.textContent="";
     d.g.forEach(function(x){var s=document.createElement("span");s.textContent=x;tg.appendChild(s)});
+    var mi=document.getElementById("mimg");
+    if(d.img){mi.setAttribute("src",d.img);mi.alt=d.t;mi.hidden=false}else{mi.hidden=true;mi.removeAttribute("src")}
+    var pl=document.getElementById("mplay");
+    if(d.u){pl.setAttribute("href",d.u);pl.hidden=false}else{pl.hidden=true;pl.removeAttribute("href")}
     document.getElementById("mclose").setAttribute("aria-label",lang==="en"?"Close":"Fermer");
+  }
+  function openP(id){
+    curP=id;fill(PD[id][lang]);
     lastF=document.activeElement;mo.classList.add("open");document.documentElement.style.overflow="hidden";
     document.getElementById("mclose").focus();
   }
-  function closeP(){mo.classList.remove("open");document.documentElement.style.overflow="";if(lastF)lastF.focus()}
-  document.querySelectorAll(".projects .row").forEach(function(r){r.addEventListener("click",function(e){e.preventDefault();openP(r.dataset.p)})});
+  function closeP(){mo.classList.remove("open");document.documentElement.style.overflow="";curP=null;if(lastF)lastF.focus()}
+  document.querySelectorAll(".projects .row").forEach(function(r){r.addEventListener("click",function(e){
+    if(r.dataset.p==="roblox"&&(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey))return;
+    e.preventDefault();openP(r.dataset.p)
+  })});
   mo.addEventListener("click",function(e){if(e.target===mo)closeP()});
   document.getElementById("mclose").addEventListener("click",closeP);
   document.addEventListener("keydown",function(e){if(e.key==="Escape"&&mo.classList.contains("open"))closeP()});

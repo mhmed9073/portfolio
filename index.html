@@ -42,7 +42,7 @@
     <p class="lead">Je transforme mes idées en projets qui marchent, dans quatre domaines.</p>
     <div class="agrid">
       <div class="acard"><div class="aico" style="color:#22b8cf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div><h3>Développement web</h3><p>Développeur full stack : sites et applications web, comme ce portfolio et ma plateforme de chat.</p></div>
-      <div class="acard"><div class="aico" style="color:#e64980"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg></div><h3>Jeux Roblox</h3><p>Création et scripting de jeux en Luau, comme mon jeu de minage avec détecteur de métaux.</p></div>
+      <div class="acard"><div class="aico" style="color:#e64980"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg></div><h3>Jeux Roblox</h3><p>Création et scripting de jeux en Luau, comme Mining Simulator.</p></div>
       <div class="acard"><div class="aico" style="color:#20c997"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div><h3>Électronique connectée</h3><p>Cartes Arduino, capteurs et automatisation, comme ma mini-serre qui arrose toute seule.</p></div>
       <div class="acard"><div class="aico" style="color:#9775fa"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Applications Android</h3><p>Applications mobiles pour mon usage perso, comme mon lecteur de musique.</p></div>
     </div>
@@ -73,7 +73,7 @@
       <div class="list">
       <a class="row" data-p="drive" data-cat="web" href="#"><img class="shot" src="drive.svg" alt="Mon Drive, logo" width="1200" height="900"><h3>Mon Drive</h3><p>Mon propre drive : un serveur de fichiers en Node.js avec connexion, upload, dossiers et lecture vidéo, accessible depuis le navigateur.</p><div class="tags"><span>Node.js</span><span>JavaScript</span><span>Sans dépendance</span></div></a>
       <a class="row" data-p="chat" data-cat="web" href="#"><img class="shot" src="orbit.svg" alt="Orbit, logo de la plateforme de chat" width="1200" height="900"><h3>Plateforme de chat</h3><p>Une application de discussion en ligne avec communautés, salons et messages en temps réel.</p><div class="tags"><span>Web</span><span>Temps réel</span></div></a>
-      <a class="row" data-p="roblox" data-cat="jeux" href="#"><img class="shot" src="roblox.svg" alt="Jeu de minage Roblox, logo" width="1200" height="900"><h3>Jeu de minage Roblox</h3><p>Un détecteur de métaux pour miner sur Terre puis dans l’espace, avec zones, boutique, sac et Game Pass.</p><div class="tags"><span>Roblox Studio</span><span>Luau</span></div></a>
+      <a class="row" data-p="roblox" data-cat="jeux" href="https://www.roblox.com/fr/games/130172806233810/Mining-Simulator" target="_blank" rel="noopener"><div class="shots"><img src="mining-simulator.webp" alt="Mining Simulator, le mineur qui frappe une pioche en or" width="1024" height="1024"><img src="mining-simulator-banner.webp" alt="Bannière de Mining Simulator, le mineur devant des cristaux" width="1344" height="756"></div><h3>Mining Simulator</h3><p>Un simulateur de minage en ligne : on mine des rochers, on vend ses minerais et on débloque toutes les zones du canyon.</p><div class="tags"><span>Roblox Studio</span><span>Luau</span></div></a>
       <a class="row" data-p="music" data-cat="web" href="#"><h3>Lecteur de musique</h3><p>Une appli Android inspirée d’Amerigo, capable de télécharger une playlist entière.</p><div class="tags"><span>Android</span><span>Mobile</span></div></a>
       <a class="row" data-p="serre" data-cat="electronique" href="#"><h3>Mini-serre connectée</h3><p>Une serre qui mesure la température, l’humidité de l’air et du sol, et arrose toute seule.</p><div class="tags"><span>Arduino Uno R4</span><span>Proteus</span></div></a>
       </div>
@@ -92,7 +92,7 @@
   </section>
 </main>
 
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mbox"><button class="mclose" id="mclose" type="button" aria-label="Fermer">×</button><h3 id="mt"></h3><p class="md" id="md"></p><ul id="ml"></ul><div class="tags" id="mtags"></div></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mbox"><button class="mclose" id="mclose" type="button" aria-label="Fermer">×</button><h3 id="mt"></h3><p class="md" id="md"></p><img class="mimg" id="mimg" alt="" width="1344" height="756" hidden><ul id="ml"></ul><div class="tags" id="mtags"></div><a class="play" id="mplay" target="_blank" rel="noopener" hidden>Jouer sur Roblox ↗</a></div></div>
 
 <div class="lang" id="lang" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
 
