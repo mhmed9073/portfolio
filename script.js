@@ -33,7 +33,7 @@
     "Jeux Roblox":"Roblox games",
     "Création et scripting de jeux en Luau, comme Mining Simulator.":"Building and scripting games in Luau, like Mining Simulator.",
     "Électronique connectée":"Connected electronics",
-    "Cartes Arduino, capteurs et automatisation, comme ma mini-serre qui arrose toute seule.":"Arduino boards, sensors and automation, like my mini greenhouse that waters itself.",
+    "Cartes Arduino et capteurs, comme mon radar infrarouge qui affiche les objets détectés.":"Arduino boards and sensors, like my infrared radar that plots detected objects.",
     "Applications Android":"Android apps",
     "Applications mobiles pour mon usage perso, comme mon lecteur de musique.":"Mobile apps for my own use, like my music player.","Tous":"All","Jeux":"Games","Électronique":"Electronics","CV ↗":"Resume ↗",
     "Je développe des logiciels, des jeux & des":"I develop software, games &","systèmes.":"systems.",
@@ -45,8 +45,9 @@
     "Un simulateur de minage en ligne : on mine des rochers, on vend ses minerais et on débloque toutes les zones du canyon.":"An online mining simulator: mine rocks, sell your ores and unlock every canyon zone.",
     "Lecteur de musique":"Music player",
     "Une appli Android inspirée d’Amerigo, capable de télécharger une playlist entière.":"An Android app inspired by Amerigo, able to download a whole playlist at once.",
-    "Mini-serre connectée":"Connected mini greenhouse",
-    "Une serre qui mesure la température, l’humidité de l’air et du sol, et arrose toute seule.":"A greenhouse that measures air temperature, air humidity and soil moisture, and waters itself.",
+    "Radar infrarouge":"Infrared radar",
+    "Un radar fait maison : le capteur repère les objets et l’écran les affiche en temps réel.":"A homemade radar: the sensor spots objects and the screen shows them in real time.",
+    "Infrarouge":"Infrared",
     "Mon propre drive : un serveur de fichiers en Node.js avec connexion, upload, dossiers et lecture vidéo, accessible depuis le navigateur.":"My own drive: a Node.js file server with sign-in, uploads, folders and video playback, accessible from the browser.",
     "Sans dépendance":"No dependencies",
     "Je suis développeur full stack et je transforme mes idées en projets qui marchent, du logiciel système aux jeux en passant par l’électronique.":"I’m a full stack developer, and I turn my ideas into projects that work, from system software to games to electronics.",
@@ -75,8 +76,8 @@
       en:{t:"Mining Simulator",d:"A Roblox mining simulator: mine, sell your ores and unlock every canyon zone.",u:"https://www.roblox.com/fr/games/130172806233810/Mining-Simulator",img:"mining-simulator-banner.webp",p:["Mine rocks with the pickaxe, then sell the ores","Zone-based progress: the canyon unlocks as you earn","Pickaxe and bag improve at the stands, to mine more and carry more","Eggs give pets that boost your earnings","A giant ore appears every 5 minutes: grab it before the others"],g:["Roblox Studio","Luau"]}},
     music:{fr:{t:"Lecteur de musique",d:"Une appli Android de lecteur de musique pour mon usage perso, inspirée d’Amerigo.",p:["Télécharger une playlist entière d’un coup","Cible : Android (d’abord pensée pour iPhone)","Usage personnel uniquement"],g:["Android","Mobile"]},
       en:{t:"Music player",d:"An Android music player app for my own use, inspired by Amerigo.",p:["Download a whole playlist at once","Target: Android (first designed for iPhone)","Personal use only"],g:["Android","Mobile"]}},
-    serre:{fr:{t:"Mini-serre connectée",d:"Un système autonome qui surveille la serre et arrose quand il le faut.",p:["Mesure de la température et de l’humidité de l’air (DHT11)","Affichage sur un écran LCD I2C 1602","Arrosage par mini pompe quand le sol est trop sec (capteur d’humidité capacitif)","Carte Arduino Uno R4, simulation préalable sous Proteus","Prévu ensuite : mesure de la luminosité et trappe pivotante"],g:["Arduino Uno R4","Proteus"]},
-      en:{t:"Connected mini greenhouse",d:"A standalone system that monitors the greenhouse and waters it when needed.",p:["Measures air temperature and humidity (DHT11)","Shows readings on an I2C 1602 LCD","Waters with a mini pump when the soil is too dry (capacitive moisture sensor)","Arduino Uno R4 board, simulated beforehand in Proteus","Planned next: light measurement and a pivoting hatch"],g:["Arduino Uno R4","Proteus"]}}
+    radar:{fr:{t:"Radar infrarouge",d:"Un radar fait maison : le capteur mesure la distance des objets et l’écran les place sur un radar, avec leur angle et leur distance.",p:["Capteur infrarouge de proximité sur une carte Arduino Uno R4","Les objets détectés s’affichent sur un écran en forme de radar","Anneaux, angles et distances dessinés en direct","Un seul câble USB pour l’alimentation et les données"],g:["Arduino Uno R4","Infrarouge"]},
+      en:{t:"Infrared radar",d:"A homemade radar: the sensor measures how far objects are and the screen plots them on a radar with their angle and distance.",p:["Infrared proximity sensor on an Arduino Uno R4 board","Detected objects appear on a radar-shaped screen","Rings, angles and distances drawn live","One USB cable for both power and data"],g:["Arduino Uno R4","Infrared"]}}
   };
   var mo=document.getElementById("modal"), lastF=null, curP=null;
   function fill(d){

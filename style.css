@@ -60,7 +60,8 @@ h1 em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;padding-rig
 .projects .row[data-cat="electronique"]::before{background:linear-gradient(135deg,#2a1a40,#9b5cf0 170%)}
 .projects .row .shot{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;background:#101116;margin-bottom:20px}
 .projects .row[data-p="roblox"] .shot{aspect-ratio:16/9;object-fit:cover}
-.projects .row[data-p="chat"]::before,.projects .row[data-p="drive"]::before,.projects .row[data-p="roblox"]::before{display:none}
+.projects .row[data-p="radar"] .shot{width:min(100%,520px);height:auto;aspect-ratio:1/1;object-fit:cover;margin:20px auto;border-radius:12px}
+.projects .row[data-p="chat"]::before,.projects .row[data-p="drive"]::before,.projects .row[data-p="roblox"]::before,.projects .row[data-p="radar"]::before{display:none}
 .projects .row h3{margin:0 22px 8px;font-size:20px;font-weight:600;letter-spacing:-.02em}
 .projects .row p{margin:0 22px 18px;font-size:14px}
 .projects .row .tags{margin:auto 22px 0;justify-content:flex-start}
