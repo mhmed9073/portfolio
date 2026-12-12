@@ -76,8 +76,8 @@
       en:{t:"Mining Simulator",d:"A Roblox mining simulator: mine, sell your ores and unlock every canyon zone.",u:"https://www.roblox.com/fr/games/130172806233810/Mining-Simulator",img:"mining-simulator-banner.webp",p:["Mine rocks with the pickaxe, then sell the ores","Zone-based progress: the canyon unlocks as you earn","Pickaxe and bag improve at the stands, to mine more and carry more","Eggs give pets that boost your earnings","A giant ore appears every 5 minutes: grab it before the others"],g:["Roblox Studio","Luau"]}},
     music:{fr:{t:"Lecteur de musique",d:"Une appli Android de lecteur de musique pour mon usage perso, inspirée d’Amerigo.",p:["Télécharger une playlist entière d’un coup","Cible : Android (d’abord pensée pour iPhone)","Usage personnel uniquement"],g:["Android","Mobile"]},
       en:{t:"Music player",d:"An Android music player app for my own use, inspired by Amerigo.",p:["Download a whole playlist at once","Target: Android (first designed for iPhone)","Personal use only"],g:["Android","Mobile"]}},
-    radar:{fr:{t:"Radar infrarouge",d:"Un radar fait maison : le capteur mesure la distance des objets et l’écran les place sur un radar, avec leur angle et leur distance.",p:["Capteur infrarouge de proximité sur une carte Arduino Uno R4","Les objets détectés s’affichent sur un écran en forme de radar","Anneaux, angles et distances dessinés en direct","Un seul câble USB pour l’alimentation et les données"],g:["Arduino Uno R4","Infrarouge"]},
-      en:{t:"Infrared radar",d:"A homemade radar: the sensor measures how far objects are and the screen plots them on a radar with their angle and distance.",p:["Infrared proximity sensor on an Arduino Uno R4 board","Detected objects appear on a radar-shaped screen","Rings, angles and distances drawn live","One USB cable for both power and data"],g:["Arduino Uno R4","Infrared"]}}
+    radar:{fr:{t:"Radar infrarouge",d:"Un radar fait maison : le capteur infrarouge repère les objets et un écran les dessine comme sur un radar.",img:"radar-infrarouge.webp",fit:1,p:["Capteur infrarouge branché sur une carte Arduino Uno R4","Les objets détectés s’affichent sur un écran en forme de radar","Anneaux et repères d’angle, comme sur un vrai radar","La carte envoie ses données à l’ordinateur par un câble USB"],g:["Arduino Uno R4","Infrarouge"]},
+      en:{t:"Infrared radar",d:"A homemade radar: the infrared sensor spots objects and a screen draws them like on a radar.",img:"radar-infrarouge.webp",fit:1,p:["Infrared sensor wired to an Arduino Uno R4 board","Detected objects appear on a radar-shaped screen","Rings and angle marks, like on a real radar","The board sends its data to the computer over a USB cable"],g:["Arduino Uno R4","Infrared"]}}
   };
   var mo=document.getElementById("modal"), lastF=null, curP=null;
   function fill(d){
@@ -88,7 +88,7 @@
     var tg=document.getElementById("mtags");tg.textContent="";
     d.g.forEach(function(x){var s=document.createElement("span");s.textContent=x;tg.appendChild(s)});
     var mi=document.getElementById("mimg");
-    if(d.img){mi.setAttribute("src",d.img);mi.alt=d.t;mi.hidden=false}else{mi.hidden=true;mi.removeAttribute("src")}
+    if(d.img){mi.setAttribute("src",d.img);mi.alt=d.t;mi.hidden=false;mi.classList.toggle("fit",!!d.fit)}else{mi.hidden=true;mi.classList.remove("fit");mi.removeAttribute("src")}
     var pl=document.getElementById("mplay");
     if(d.u){pl.setAttribute("href",d.u);pl.hidden=false}else{pl.hidden=true;pl.removeAttribute("href")}
     document.getElementById("mclose").setAttribute("aria-label",lang==="en"?"Close":"Fermer");

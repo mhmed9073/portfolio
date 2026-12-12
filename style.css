@@ -60,7 +60,7 @@ h1 em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;padding-rig
 .projects .row[data-cat="electronique"]::before{background:linear-gradient(135deg,#2a1a40,#9b5cf0 170%)}
 .projects .row .shot{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;background:#101116;margin-bottom:20px}
 .projects .row[data-p="roblox"] .shot{aspect-ratio:16/9;object-fit:cover}
-.projects .row[data-p="radar"] .shot{width:min(100%,520px);height:auto;aspect-ratio:1/1;object-fit:cover;margin:20px auto;border-radius:12px}
+.projects .row[data-p="radar"] .shot{width:min(100%,520px);height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 57%;margin:20px auto;border-radius:12px}
 .projects .row[data-p="chat"]::before,.projects .row[data-p="drive"]::before,.projects .row[data-p="roblox"]::before,.projects .row[data-p="radar"]::before{display:none}
 .projects .row h3{margin:0 22px 8px;font-size:20px;font-weight:600;letter-spacing:-.02em}
 .projects .row p{margin:0 22px 18px;font-size:14px}
@@ -126,6 +126,7 @@ h1 em{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;padding-rig
 .mbox .md{color:var(--muted);margin:0 0 20px;font-size:15px}
 .mbox .mimg{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:0 0 20px}
 .mbox .mimg[hidden]{display:none}
+.mbox .mimg.fit{width:auto;max-width:100%;aspect-ratio:auto;height:min(60vh,540px);object-fit:contain;margin:0 auto 20px}
 .mbox ul{margin:0 0 22px;padding-left:20px;display:grid;gap:8px;font-size:15px;color:#d6d6d2}
 .mbox .tags{justify-content:flex-start}
 .mbox .tags span{background:rgba(140,100,255,.12);border-color:rgba(140,100,255,.35);color:#b9a6ff}
